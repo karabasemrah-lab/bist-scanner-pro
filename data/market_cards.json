@@ -4,10 +4,9 @@
       "code": "XU100",
       "name": "BIST 100",
       "category": "Endeks",
-      "value": 10692.4,
-      "changePct": -2.11,
+      "value": 10665.3,
+      "changePct": -0.25,
       "spark": [
-        11220.4004,
         11117.0,
         11152.0,
         11151.0,
@@ -38,7 +37,8 @@
         11107.5996,
         10888.2002,
         10922.5,
-        10692.4004
+        10692.4004,
+        10665.2998
       ]
     },
     {
@@ -168,10 +168,9 @@
       "code": "USDTRY",
       "name": "Dolar / TL",
       "category": "Döviz",
-      "value": 51.04,
-      "changePct": 0.11,
+      "value": 51.06,
+      "changePct": 0.08,
       "spark": [
-        49.7388,
         49.7809,
         49.7992,
         49.8295,
@@ -202,17 +201,17 @@
         50.8845,
         50.9838,
         50.9794,
-        51.036
+        51.0186,
+        51.0569
       ]
     },
     {
       "code": "EURTRY",
       "name": "Euro / TL",
       "category": "Döviz",
-      "value": 55.46,
-      "changePct": 0.45,
+      "value": 55.52,
+      "changePct": 0.07,
       "spark": [
-        55.8307,
         55.6456,
         55.4426,
         55.6881,
@@ -243,15 +242,16 @@
         55.3247,
         55.1474,
         55.2175,
-        55.4633
+        55.4784,
+        55.517
       ]
     },
     {
       "code": "XAUUSD",
       "name": "Altın Ons / USD",
       "category": "Emtia",
-      "value": 3795.2,
-      "changePct": 0.27,
+      "value": 3777.9,
+      "changePct": -0.18,
       "spark": [
         4007.8999,
         4038.3999,
@@ -284,15 +284,15 @@
         3770.8999,
         3783.3,
         3784.8,
-        3795.2
+        3777.8999
       ]
     },
     {
       "code": "XAGUSD",
       "name": "Gümüş / USD",
       "category": "Emtia",
-      "value": 45.93,
-      "changePct": 2.9,
+      "value": 45.1,
+      "changePct": 1.03,
       "spark": [
         53.711,
         54.108,
@@ -325,15 +325,15 @@
         45.926,
         45.683,
         44.634,
-        45.93
+        45.095
       ]
     },
     {
       "code": "BRENT",
       "name": "Brent Petrol / USD",
       "category": "Enerji",
-      "value": 89.68,
-      "changePct": -0.23,
+      "value": 90.93,
+      "changePct": 1.16,
       "spark": [
         116.72,
         115.81,
@@ -366,15 +366,15 @@
         92.94,
         91.63,
         89.89,
-        89.68
+        90.93
       ]
     },
     {
       "code": "WTI",
       "name": "WTI Petrol / USD",
       "category": "Enerji",
-      "value": 81.31,
-      "changePct": -0.34,
+      "value": 82.44,
+      "changePct": 1.04,
       "spark": [
         103.27,
         101.76,
@@ -407,15 +407,15 @@
         84.36,
         83.15,
         81.59,
-        81.31
+        82.44
       ]
     },
     {
       "code": "NATGAS",
       "name": "Doğal Gaz / USD",
       "category": "Enerji",
-      "value": 3.5,
-      "changePct": 0.75,
+      "value": 3.57,
+      "changePct": 2.73,
       "spark": [
         2.64,
         2.602,
@@ -448,15 +448,15 @@
         3.659,
         3.584,
         3.477,
-        3.503
+        3.572
       ]
     },
     {
       "code": "COPPER",
       "name": "Bakır / USD",
       "category": "Metal",
-      "value": 5.62,
-      "changePct": 2.82,
+      "value": 5.6,
+      "changePct": 2.37,
       "spark": [
         6.476,
         6.508,
@@ -489,15 +489,15 @@
         5.618,
         5.578,
         5.469,
-        5.623
+        5.5985
       ]
     },
     {
       "code": "PLATIN",
       "name": "Platin / USD",
       "category": "Metal",
-      "value": 1353.3,
-      "changePct": 0.62,
+      "value": 1329.3,
+      "changePct": -1.17,
       "spark": [
         1554.2,
         1536.7,
@@ -530,15 +530,15 @@
         1354.8,
         1351.1,
         1345.0,
-        1353.3
+        1329.3
       ]
     },
     {
       "code": "PALLAD",
       "name": "Paladyum / USD",
       "category": "Metal",
-      "value": 948.0,
-      "changePct": 0.79,
+      "value": 934.0,
+      "changePct": -0.7,
       "spark": [
         1046.6,
         1047.9,
@@ -571,15 +571,15 @@
         942.6,
         956.3,
         940.6,
-        948.0
+        934.0
       ]
     },
     {
       "code": "WHEAT",
       "name": "Buğday / USD",
       "category": "Tarım",
-      "value": 584.0,
-      "changePct": 5.65,
+      "value": 578.5,
+      "changePct": 4.66,
       "spark": [
         625.0,
         616.0,
@@ -612,15 +612,15 @@
         561.5,
         557.5,
         552.75,
-        584.0
+        578.5
       ]
     },
     {
       "code": "CORN",
       "name": "Mısır / USD",
       "category": "Tarım",
-      "value": 459.25,
-      "changePct": 3.61,
+      "value": 452.25,
+      "changePct": 2.03,
       "spark": [
         456.0,
         455.0,
@@ -653,17 +653,16 @@
         450.0,
         444.5,
         443.25,
-        459.25
+        452.25
       ]
     },
     {
       "code": "BTCUSD",
       "name": "Bitcoin / USD",
       "category": "Kripto",
-      "value": 47277.86,
-      "changePct": 1.87,
+      "value": 47521.49,
+      "changePct": 0.25,
       "spark": [
-        75746.9297,
         75747.5781,
         74584.6484,
         75223.1484,
@@ -694,11 +693,12 @@
         45358.2891,
         43018.3359,
         46408.9492,
-        47277.8594
+        47403.4336,
+        47521.4883
       ]
     }
   ],
-  "updatedAt": "2026-12-08 05:29:37",
+  "updatedAt": "2026-12-09 02:12:10",
   "warning": null,
   "fromCache": false
 }
