@@ -3,15 +3,15 @@
   "health": {
     "score": 13,
     "label": "Zayıf",
-    "positivePct": 38,
+    "positivePct": 39,
     "trendPct": 1,
-    "breakouts": 7,
-    "distribution": 333,
+    "breakouts": 5,
+    "distribution": 329,
     "reasons": [
       {
         "name": "Pozitif kapanış oranı",
-        "value": 38,
-        "impact": -4
+        "value": 39,
+        "impact": -3
       },
       {
         "name": "EMA trend uyumu",
@@ -20,8 +20,8 @@
       },
       {
         "name": "Breakout sayısı",
-        "value": 7,
-        "impact": 7
+        "value": 5,
+        "impact": 5
       },
       {
         "name": "70+ skor hisseler",
@@ -31,985 +31,1228 @@
     ]
   },
   "breadth": {
-    "total": 536,
-    "advancing": 203,
-    "declining": 309,
-    "unchanged": 24,
-    "advancePct": 38,
+    "total": 539,
+    "advancing": 210,
+    "declining": 293,
+    "unchanged": 36,
+    "advancePct": 39,
     "aboveEmaPct": 1,
-    "volumeSpikePct": 1,
+    "volumeSpikePct": 14,
     "strongPct": 0
   },
   "marketLists": {
     "advancers": [
       {
-        "symbol": "HATSN",
-        "name": "HAT-SAN GEMİ İNŞAA BAKIM ONARIM DENİZ NAKLİYAT SANAYİ VE TİCARET A.Ş.",
-        "changePct": 20.96,
-        "volumeRatio": 0.19,
-        "volume": 255646,
-        "score": 37,
-        "setup": "Sıkışma"
-      },
-      {
-        "symbol": "DOHOL",
-        "name": "DOĞAN ŞİRKETLER GRUBU HOLDİNG A.Ş.",
-        "changePct": 20.94,
-        "volumeRatio": 2.16,
-        "volume": 29509929,
-        "score": 57,
-        "setup": "Breakout"
-      },
-      {
-        "symbol": "RALYH",
-        "name": "RAL YATIRIM HOLDİNG A.Ş.",
-        "changePct": 20.73,
-        "volumeRatio": 0.15,
-        "volume": 804064,
-        "score": 25,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "TEHOL",
-        "name": "TERA YATIRIM TEKNOLOJİ HOLDİNG A.Ş.",
-        "changePct": 20.43,
-        "volumeRatio": 0.16,
-        "volume": 17323085,
-        "score": 29,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "IZFAS",
-        "name": "İZMİR FIRÇA SANAYİ VE TİCARET A.Ş.",
-        "changePct": 20.31,
-        "volumeRatio": 0.81,
-        "volume": 9146118,
-        "score": 21,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "DGNMO",
-        "name": "DOĞANLAR MOBİLYA GRUBU İMALAT SANAYİ VE TİCARET A.Ş.",
-        "changePct": 20.12,
-        "volumeRatio": 0.91,
-        "volume": 3814667,
-        "score": 38,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "SKYLP",
-        "name": "SKYALP FİNANSAL TEKNOLOJİLER VE DANIŞMANLIK A.Ş.",
-        "changePct": 19.4,
-        "volumeRatio": 0.89,
-        "volume": 222291,
-        "score": 19,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "SAMAT",
-        "name": "SARAY MATBAACILIK KAĞITÇILIK KIRTASİYECİLİK TİCARET VE SANAYİ A.Ş.",
-        "changePct": 18.63,
-        "volumeRatio": 0.62,
-        "volume": 444050,
-        "score": 41,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "SUNTK",
-        "name": "SUN TEKSTİL SANAYİ VE TİCARET A.Ş.",
-        "changePct": 17.85,
-        "volumeRatio": 0.97,
-        "volume": 1398155,
-        "score": 25,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "PLTUR",
-        "name": "PLATFORM TURİZM TAŞIMACILIK GIDA İNŞAAT TEMİZLİK HİZMETLERİ SANAYİ VE TİCARET A.Ş.",
-        "changePct": 16.73,
-        "volumeRatio": 5.32,
-        "volume": 2392152,
-        "score": 52,
+        "symbol": "SANEL",
+        "name": "SAN-EL MÜHENDİSLİK ELEKTRİK TAAHHÜT SANAYİ VE TİCARET A.Ş.",
+        "changePct": 10.0,
+        "volumeRatio": 1.94,
+        "volume": 351071,
+        "score": 47,
         "setup": "Zayıf"
       },
       {
         "symbol": "EMKEL",
         "name": "EMEK ELEKTRİK ENDÜSTRİSİ A.Ş.",
-        "changePct": 14.29,
-        "volumeRatio": 1.09,
-        "volume": 8766565,
+        "changePct": 10.0,
+        "volumeRatio": 1.11,
+        "volume": 8856492,
         "score": 25,
         "setup": "Zayıf"
       },
       {
-        "symbol": "RTALB",
-        "name": "RTA LABORATUVARLARI BİYOLOJİK ÜRÜNLER İLAÇ VE MAKİNE SANAYİ TİCARET A.Ş.",
-        "changePct": 13.27,
-        "volumeRatio": 1.35,
-        "volume": 26737602,
-        "score": 53,
+        "symbol": "SKYLP",
+        "name": "SKYALP FİNANSAL TEKNOLOJİLER VE DANIŞMANLIK A.Ş.",
+        "changePct": 10.0,
+        "volumeRatio": 0.78,
+        "volume": 194211,
+        "score": 16,
         "setup": "Zayıf"
       },
       {
-        "symbol": "ULUSE",
-        "name": "ULUSOY ELEKTRİK İMALAT TAAHHÜT VE TİCARET A.Ş.",
-        "changePct": 12.41,
-        "volumeRatio": 0.49,
-        "volume": 55294,
-        "score": 39,
+        "symbol": "POLHO",
+        "name": "POLİSAN HOLDİNG A.Ş.",
+        "changePct": 9.99,
+        "volumeRatio": 2.63,
+        "volume": 8983311,
+        "score": 62,
+        "setup": "Breakout"
+      },
+      {
+        "symbol": "HATSN",
+        "name": "HAT-SAN GEMİ İNŞAA BAKIM ONARIM DENİZ NAKLİYAT SANAYİ VE TİCARET A.Ş.",
+        "changePct": 9.98,
+        "volumeRatio": 2.18,
+        "volume": 2971396,
+        "score": 43,
+        "setup": "Sıkışma"
+      },
+      {
+        "symbol": "SUNTK",
+        "name": "SUN TEKSTİL SANAYİ VE TİCARET A.Ş.",
+        "changePct": 9.98,
+        "volumeRatio": 1.97,
+        "volume": 2829609,
+        "score": 32,
         "setup": "Zayıf"
       },
       {
-        "symbol": "KRTEK",
-        "name": "KARSU TEKSTİL SANAYİİ VE TİCARET A.Ş.",
-        "changePct": 11.46,
-        "volumeRatio": 0.57,
-        "volume": 1036386,
-        "score": 45,
+        "symbol": "DOHOL",
+        "name": "DOĞAN ŞİRKETLER GRUBU HOLDİNG A.Ş.",
+        "changePct": 9.97,
+        "volumeRatio": 0.17,
+        "volume": 2375778,
+        "score": 35,
         "setup": "Pozitif Uyumsuzluk"
       },
       {
-        "symbol": "KUVVA",
-        "name": "KUVVA GIDA TİCARET VE SANAYİ YATIRIMLARI A.Ş.",
-        "changePct": 11.44,
-        "volumeRatio": 1.07,
-        "volume": 97268,
-        "score": 29,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "PAMEL",
-        "name": "PAMEL YENİLENEBİLİR ELEKTRİK ÜRETİM A.Ş.",
-        "changePct": 10.04,
-        "volumeRatio": 0.51,
-        "volume": 74442,
-        "score": 38,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "ANGEN",
-        "name": "ANATOLİA TANI VE BİYOTEKNOLOJİ ÜRÜNLERİ ARAŞTIRMA GELİŞTİRME SANAYİ VE TİCARET A.Ş.",
+        "symbol": "CRDFA",
+        "name": "CREDITWEST FAKTORİNG A.Ş.",
         "changePct": 9.97,
-        "volumeRatio": 2.89,
-        "volume": 6159622,
-        "score": 52,
+        "volumeRatio": 1.55,
+        "volume": 4617669,
+        "score": 27,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "PLTUR",
+        "name": "PLATFORM TURİZM TAŞIMACILIK GIDA İNŞAAT TEMİZLİK HİZMETLERİ SANAYİ VE TİCARET A.Ş.",
+        "changePct": 9.95,
+        "volumeRatio": 1.49,
+        "volume": 669436,
+        "score": 42,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "OZRDN",
+        "name": "ÖZERDEN AMBALAJ SANAYİ A.Ş.",
+        "changePct": 9.95,
+        "volumeRatio": 1.8,
+        "volume": 700556,
+        "score": 33,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "RALYH",
+        "name": "RAL YATIRIM HOLDİNG A.Ş.",
+        "changePct": 9.94,
+        "volumeRatio": 0.41,
+        "volume": 2127225,
+        "score": 25,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "IZFAS",
+        "name": "İZMİR FIRÇA SANAYİ VE TİCARET A.Ş.",
+        "changePct": 9.93,
+        "volumeRatio": 0.8,
+        "volume": 9020490,
+        "score": 16,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "DGNMO",
+        "name": "DOĞANLAR MOBİLYA GRUBU İMALAT SANAYİ VE TİCARET A.Ş.",
+        "changePct": 9.86,
+        "volumeRatio": 1.66,
+        "volume": 6933920,
+        "score": 44,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "MANAS",
+        "name": "MANAS ENERJİ YÖNETİMİ SANAYİ VE TİCARET A.Ş.",
+        "changePct": 9.81,
+        "volumeRatio": 0.47,
+        "volume": 16447082,
+        "score": 28,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "SAMAT",
+        "name": "SARAY MATBAACILIK KAĞITÇILIK KIRTASİYECİLİK TİCARET VE SANAYİ A.Ş.",
+        "changePct": 9.8,
+        "volumeRatio": 2.28,
+        "volume": 1639449,
+        "score": 46,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "TEHOL",
+        "name": "TERA YATIRIM TEKNOLOJİ HOLDİNG A.Ş.",
+        "changePct": 9.79,
+        "volumeRatio": 0.21,
+        "volume": 22793115,
+        "score": 25,
         "setup": "Zayıf"
       },
       {
         "symbol": "PRZMA",
         "name": "PRİZMA PRES MATBAACILIK YAYINCILIK SANAYİ VE TİCARET A.Ş.",
         "changePct": 9.68,
-        "volumeRatio": 0.01,
-        "volume": 115160,
-        "score": 14,
+        "volumeRatio": 0.25,
+        "volume": 2695237,
+        "score": 16,
         "setup": "Zayıf"
       },
       {
-        "symbol": "BASGZ",
-        "name": "BAŞKENT DOĞALGAZ DAĞITIM GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-        "changePct": 9.55,
-        "volumeRatio": 0.46,
-        "volume": 261237,
-        "score": 24,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "POLHO",
-        "name": "POLİSAN HOLDİNG A.Ş.",
+        "symbol": "YKSLN",
+        "name": "YÜKSELEN ÇELİK A.Ş.",
         "changePct": 9.49,
-        "volumeRatio": 0.62,
-        "volume": 2105646,
-        "score": 51,
+        "volumeRatio": 4.03,
+        "volume": 38535767,
+        "score": 43,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "DERHL",
+        "name": "DERLÜKS YATIRIM HOLDİNG A.Ş.",
+        "changePct": 9.3,
+        "volumeRatio": 4.38,
+        "volume": 36423887,
+        "score": 28,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "TGSAS",
+        "name": "TGS DIŞ TİCARET A.Ş.",
+        "changePct": 7.68,
+        "volumeRatio": 1.45,
+        "volume": 1377844,
+        "score": 41,
         "setup": "Zayıf"
       }
     ],
     "decliners": [
       {
-        "symbol": "DUNYH",
-        "name": "DÜNYA HOLDİNG A.Ş.",
-        "changePct": -88.41,
-        "volumeRatio": 0.0,
-        "volume": 430518,
-        "score": 17,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "MAGEN",
-        "name": "MARGÜN ENERJİ ÜRETİM SANAYİ VE TİCARET A.Ş.",
-        "changePct": -18.52,
-        "volumeRatio": 0.15,
-        "volume": 6588240,
-        "score": 10,
+        "symbol": "FZLGY",
+        "name": "FUZUL GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+        "changePct": -10.0,
+        "volumeRatio": 1.64,
+        "volume": 95235882,
+        "score": 35,
         "setup": "Zayıf"
       },
       {
         "symbol": "ODINE",
         "name": "ODİNE SOLUTİONS TEKNOLOJİ TİCARET VE SANAYİ A.Ş.",
-        "changePct": -13.63,
-        "volumeRatio": 0.2,
-        "volume": 2100733,
+        "changePct": -10.0,
+        "volumeRatio": 1.21,
+        "volume": 12408701,
         "score": 15,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "FZLGY",
-        "name": "FUZUL GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-        "changePct": -13.29,
-        "volumeRatio": 0.27,
-        "volume": 15648041,
-        "score": 30,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "SEKUR",
-        "name": "SEKURO PLASTİK AMBALAJ SANAYİ A.Ş.",
-        "changePct": -12.29,
-        "volumeRatio": 0.02,
-        "volume": 20696,
-        "score": 18,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "UFUK",
-        "name": "UFUK YATIRIM YÖNETİM VE GAYRİMENKUL A.Ş.",
-        "changePct": -11.59,
-        "volumeRatio": 0.12,
-        "volume": 138880,
-        "score": 6,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "ALKLC",
-        "name": "ALTINKILIÇ GIDA VE SÜT SANAYİ TİCARET A.Ş.",
-        "changePct": -11.31,
-        "volumeRatio": 0.03,
-        "volume": 151126,
-        "score": 12,
         "setup": "Zayıf"
       },
       {
         "symbol": "LYDHO",
         "name": "LYDİA HOLDİNG A.Ş.",
-        "changePct": -9.53,
-        "volumeRatio": 0.1,
-        "volume": 1591005,
-        "score": 9,
+        "changePct": -9.98,
+        "volumeRatio": 0.86,
+        "volume": 13297255,
+        "score": 7,
         "setup": "Zayıf"
       },
       {
-        "symbol": "DOGUB",
-        "name": "DOĞUSAN BORU SANAYİ VE TİCARET A.Ş.",
-        "changePct": -9.34,
-        "volumeRatio": 0.24,
-        "volume": 142813,
-        "score": 19,
+        "symbol": "UFUK",
+        "name": "UFUK YATIRIM YÖNETİM VE GAYRİMENKUL A.Ş.",
+        "changePct": -9.97,
+        "volumeRatio": 1.28,
+        "volume": 1494042,
+        "score": 7,
         "setup": "Zayıf"
       },
       {
-        "symbol": "OZATD",
-        "name": "ÖZATA DENİZCİLİK SANAYİ VE TİCARET A.Ş.",
-        "changePct": -8.33,
-        "volumeRatio": 0.07,
-        "volume": 218319,
-        "score": 16,
-        "setup": "Zayıf"
+        "symbol": "LIDER",
+        "name": "LDR TURİZM A.Ş.",
+        "changePct": -9.95,
+        "volumeRatio": 1.74,
+        "volume": 43758397,
+        "score": 27,
+        "setup": "Pozitif Uyumsuzluk"
       },
       {
-        "symbol": "KARTN",
-        "name": "KARTONSAN KARTON SANAYİ VE TİCARET A.Ş.",
-        "changePct": -7.97,
-        "volumeRatio": 0.13,
-        "volume": 166142,
-        "score": 43,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "BRKVY",
-        "name": "BİRİKİM VARLIK YÖNETİM A.Ş.",
-        "changePct": -7.59,
-        "volumeRatio": 0.08,
-        "volume": 81637,
-        "score": 13,
+        "symbol": "HDFGS",
+        "name": "HEDEF GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.",
+        "changePct": -9.93,
+        "volumeRatio": 2.13,
+        "volume": 288059363,
+        "score": 42,
         "setup": "Zayıf"
       },
       {
         "symbol": "EUHOL",
         "name": "EURO YATIRIM HOLDİNG A.Ş.",
-        "changePct": -7.49,
-        "volumeRatio": 0.87,
-        "volume": 210020,
+        "changePct": -9.9,
+        "volumeRatio": 10.17,
+        "volume": 2444625,
+        "score": 22,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "HEDEF",
+        "name": "HEDEF HOLDİNG A.Ş.",
+        "changePct": -9.86,
+        "volumeRatio": 2.6,
+        "volume": 879433667,
+        "score": 26,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "MAGEN",
+        "name": "MARGÜN ENERJİ ÜRETİM SANAYİ VE TİCARET A.Ş.",
+        "changePct": -9.76,
+        "volumeRatio": 1.39,
+        "volume": 62870048,
+        "score": 10,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "DOGUB",
+        "name": "DOĞUSAN BORU SANAYİ VE TİCARET A.Ş.",
+        "changePct": -9.67,
+        "volumeRatio": 0.64,
+        "volume": 388870,
+        "score": 14,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "SEKUR",
+        "name": "SEKURO PLASTİK AMBALAJ SANAYİ A.Ş.",
+        "changePct": -9.5,
+        "volumeRatio": 0.61,
+        "volume": 830013,
         "score": 15,
         "setup": "Zayıf"
       },
       {
-        "symbol": "PASEU",
-        "name": "PASİFİK EURASİA LOJİSTİK DIŞ TİCARET A.Ş.",
-        "changePct": -7.49,
-        "volumeRatio": 0.08,
-        "volume": 2257704,
-        "score": 14,
+        "symbol": "KARTN",
+        "name": "KARTONSAN KARTON SANAYİ VE TİCARET A.Ş.",
+        "changePct": -9.44,
+        "volumeRatio": 0.83,
+        "volume": 1058661,
+        "score": 38,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "LYDYE",
+        "name": "LYDİA YEŞİL ENERJİ KAYNAKLARI A.Ş.",
+        "changePct": -8.91,
+        "volumeRatio": 0.62,
+        "volume": 27610,
+        "score": 18,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "ALKLC",
+        "name": "ALTINKILIÇ GIDA VE SÜT SANAYİ TİCARET A.Ş.",
+        "changePct": -8.35,
+        "volumeRatio": 0.14,
+        "volume": 797291,
+        "score": 12,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "TMPOL",
+        "name": "TEMAPOL POLİMER PLASTİK VE İNŞAAT SANAYİ TİCARET A.Ş.",
+        "changePct": -8.09,
+        "volumeRatio": 0.92,
+        "volume": 2533726,
+        "score": 20,
         "setup": "Zayıf"
       },
       {
         "symbol": "IHLGM",
         "name": "İHLAS GAYRİMENKUL PROJE GELİŞTİRME VE TİCARET A.Ş.",
         "changePct": -7.35,
-        "volumeRatio": 0.06,
-        "volume": 3440020,
+        "volumeRatio": 1.15,
+        "volume": 67501791,
         "score": 28,
         "setup": "Zayıf"
       },
       {
-        "symbol": "BULGS",
-        "name": "BULLS GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.",
-        "changePct": -7.33,
-        "volumeRatio": 0.12,
-        "volume": 1474107,
-        "score": 6,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "ONCSM",
-        "name": "ONCOSEM ONKOLOJİK SİSTEMLER SANAYİ VE TİCARET A.Ş.",
-        "changePct": -7.23,
-        "volumeRatio": 0.12,
-        "volume": 1284566,
-        "score": 31,
+        "symbol": "AVHOL",
+        "name": "AVRUPA YATIRIM HOLDİNG A.Ş.",
+        "changePct": -7.13,
+        "volumeRatio": 1.28,
+        "volume": 1286268,
+        "score": 22,
         "setup": "Pozitif Uyumsuzluk"
       },
       {
-        "symbol": "BINHO",
-        "name": "1000 YATIRIMLAR HOLDİNG A.Ş.",
-        "changePct": -7.14,
-        "volumeRatio": 0.09,
-        "volume": 2725827,
-        "score": 15,
+        "symbol": "EKOS",
+        "name": "EKOS TEKNOLOJİ VE ELEKTRİK A.Ş.",
+        "changePct": -7.0,
+        "volumeRatio": 2.32,
+        "volume": 12823054,
+        "score": 27,
         "setup": "Zayıf"
       },
       {
-        "symbol": "GZNMI",
-        "name": "GEZİNOMİ SEYAHAT TURİZM TİCARET A.Ş.",
-        "changePct": -6.85,
-        "volumeRatio": 0.15,
-        "volume": 348228,
-        "score": 10,
+        "symbol": "YYAPI",
+        "name": "YEŞİL YAPI ENDÜSTRİSİ A.Ş.",
+        "changePct": -6.98,
+        "volumeRatio": 3.89,
+        "volume": 8136130,
+        "score": 27,
         "setup": "Zayıf"
       },
       {
-        "symbol": "BIGTK",
-        "name": "BİG MEDYA TEKNOLOJİ A.Ş.",
-        "changePct": -6.79,
-        "volumeRatio": 0.04,
-        "volume": 72735,
+        "symbol": "PASEU",
+        "name": "PASİFİK EURASİA LOJİSTİK DIŞ TİCARET A.Ş.",
+        "changePct": -6.83,
+        "volumeRatio": 0.84,
+        "volume": 24449490,
         "score": 15,
         "setup": "Zayıf"
       }
     ],
     "volumeLeaders": [
       {
-        "symbol": "PLTUR",
-        "name": "PLATFORM TURİZM TAŞIMACILIK GIDA İNŞAAT TEMİZLİK HİZMETLERİ SANAYİ VE TİCARET A.Ş.",
-        "changePct": 16.73,
-        "volumeRatio": 5.32,
-        "volume": 2392152,
-        "score": 52,
+        "symbol": "EUHOL",
+        "name": "EURO YATIRIM HOLDİNG A.Ş.",
+        "changePct": -9.9,
+        "volumeRatio": 10.17,
+        "volume": 2444625,
+        "score": 22,
         "setup": "Zayıf"
       },
       {
-        "symbol": "ANGEN",
-        "name": "ANATOLİA TANI VE BİYOTEKNOLOJİ ÜRÜNLERİ ARAŞTIRMA GELİŞTİRME SANAYİ VE TİCARET A.Ş.",
-        "changePct": 9.97,
-        "volumeRatio": 2.89,
-        "volume": 6159622,
-        "score": 52,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "DOHOL",
-        "name": "DOĞAN ŞİRKETLER GRUBU HOLDİNG A.Ş.",
-        "changePct": 20.94,
-        "volumeRatio": 2.16,
-        "volume": 29509929,
-        "score": 57,
-        "setup": "Breakout"
-      },
-      {
-        "symbol": "RTALB",
-        "name": "RTA LABORATUVARLARI BİYOLOJİK ÜRÜNLER İLAÇ VE MAKİNE SANAYİ TİCARET A.Ş.",
-        "changePct": 13.27,
-        "volumeRatio": 1.35,
-        "volume": 26737602,
-        "score": 53,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "EMKEL",
-        "name": "EMEK ELEKTRİK ENDÜSTRİSİ A.Ş.",
-        "changePct": 14.29,
-        "volumeRatio": 1.09,
-        "volume": 8766565,
-        "score": 25,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "KUVVA",
-        "name": "KUVVA GIDA TİCARET VE SANAYİ YATIRIMLARI A.Ş.",
-        "changePct": 11.44,
-        "volumeRatio": 1.07,
-        "volume": 97268,
-        "score": 29,
-        "setup": "Zayıf"
+        "symbol": "GWIND",
+        "name": "GALATA WIND ENERJİ A.Ş.",
+        "changePct": 3.87,
+        "volumeRatio": 4.68,
+        "volume": 5409276,
+        "score": 47,
+        "setup": "Pozitif Uyumsuzluk"
       },
       {
         "symbol": "DERHL",
         "name": "DERLÜKS YATIRIM HOLDİNG A.Ş.",
-        "changePct": 4.65,
-        "volumeRatio": 1.0,
-        "volume": 8341733,
-        "score": 17,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "SUNTK",
-        "name": "SUN TEKSTİL SANAYİ VE TİCARET A.Ş.",
-        "changePct": 17.85,
-        "volumeRatio": 0.97,
-        "volume": 1398155,
-        "score": 25,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "PAPIL",
-        "name": "PAPİLON SAVUNMA TEKNOLOJİ VE TİCARET A.Ş.",
-        "changePct": 1.9,
-        "volumeRatio": 0.92,
-        "volume": 2246331,
-        "score": 25,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "SDTTR",
-        "name": "SDT UZAY VE SAVUNMA TEKNOLOJİLERİ A.Ş.",
-        "changePct": 7.59,
-        "volumeRatio": 0.91,
-        "volume": 4144686,
-        "score": 28,
-        "setup": "Pozitif Uyumsuzluk"
-      },
-      {
-        "symbol": "DGNMO",
-        "name": "DOĞANLAR MOBİLYA GRUBU İMALAT SANAYİ VE TİCARET A.Ş.",
-        "changePct": 20.12,
-        "volumeRatio": 0.91,
-        "volume": 3814667,
-        "score": 38,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "SKYLP",
-        "name": "SKYALP FİNANSAL TEKNOLOJİLER VE DANIŞMANLIK A.Ş.",
-        "changePct": 19.4,
-        "volumeRatio": 0.89,
-        "volume": 222291,
-        "score": 19,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "EUHOL",
-        "name": "EURO YATIRIM HOLDİNG A.Ş.",
-        "changePct": -7.49,
-        "volumeRatio": 0.87,
-        "volume": 210020,
-        "score": 15,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "IZFAS",
-        "name": "İZMİR FIRÇA SANAYİ VE TİCARET A.Ş.",
-        "changePct": 20.31,
-        "volumeRatio": 0.81,
-        "volume": 9146118,
-        "score": 21,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "SNGYO",
-        "name": "SİNPAŞ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-        "changePct": 2.27,
-        "volumeRatio": 0.72,
-        "volume": 8810609,
+        "changePct": 9.3,
+        "volumeRatio": 4.38,
+        "volume": 36423887,
         "score": 28,
         "setup": "Zayıf"
-      },
-      {
-        "symbol": "GOZDE",
-        "name": "GÖZDE GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.",
-        "changePct": 7.09,
-        "volumeRatio": 0.7,
-        "volume": 368403,
-        "score": 46,
-        "setup": "Pozitif Uyumsuzluk"
       },
       {
         "symbol": "YKSLN",
         "name": "YÜKSELEN ÇELİK A.Ş.",
-        "changePct": 3.8,
-        "volumeRatio": 0.64,
-        "volume": 6154190,
-        "score": 30,
+        "changePct": 9.49,
+        "volumeRatio": 4.03,
+        "volume": 38535767,
+        "score": 43,
         "setup": "Zayıf"
+      },
+      {
+        "symbol": "AKGRT",
+        "name": "AKSİGORTA A.Ş.",
+        "changePct": 1.98,
+        "volumeRatio": 3.98,
+        "volume": 27564602,
+        "score": 34,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "DITAS",
+        "name": "DİTAŞ BDY YEDEK PARÇA İMALAT VE TEKNİK A.Ş.",
+        "changePct": 2.78,
+        "volumeRatio": 3.92,
+        "volume": 6439884,
+        "score": 29,
+        "setup": "Pozitif Uyumsuzluk"
+      },
+      {
+        "symbol": "YYAPI",
+        "name": "YEŞİL YAPI ENDÜSTRİSİ A.Ş.",
+        "changePct": -6.98,
+        "volumeRatio": 3.89,
+        "volume": 8136130,
+        "score": 27,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "PSDTC",
+        "name": "PERGAMON STATUS DIŞ TİCARET A.Ş.",
+        "changePct": 2.6,
+        "volumeRatio": 3.15,
+        "volume": 1486057,
+        "score": 40,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "IZENR",
+        "name": "İZDEMİR ENERJİ ELEKTRİK ÜRETİM A.Ş.",
+        "changePct": 5.9,
+        "volumeRatio": 3.13,
+        "volume": 28119000,
+        "score": 45,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "PETUN",
+        "name": "PINAR ENTEGRE ET VE UN SANAYİİ A.Ş.",
+        "changePct": 4.56,
+        "volumeRatio": 2.87,
+        "volume": 2357098,
+        "score": 48,
+        "setup": "Pozitif Uyumsuzluk"
+      },
+      {
+        "symbol": "ANSGR",
+        "name": "ANADOLU ANONİM TÜRK SİGORTA ŞİRKETİ",
+        "changePct": 2.85,
+        "volumeRatio": 2.76,
+        "volume": 6382658,
+        "score": 42,
+        "setup": "Pozitif Uyumsuzluk"
+      },
+      {
+        "symbol": "OFSYM",
+        "name": "OFİS YEM GIDA SANAYİ TİCARET A.Ş.",
+        "changePct": 5.44,
+        "volumeRatio": 2.74,
+        "volume": 654620,
+        "score": 40,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "KAYSE",
+        "name": "KAYSERİ ŞEKER FABRİKASI A.Ş.",
+        "changePct": -5.63,
+        "volumeRatio": 2.63,
+        "volume": 17812347,
+        "score": 33,
+        "setup": "Pozitif Uyumsuzluk"
       },
       {
         "symbol": "POLHO",
         "name": "POLİSAN HOLDİNG A.Ş.",
-        "changePct": 9.49,
-        "volumeRatio": 0.62,
-        "volume": 2105646,
-        "score": 51,
+        "changePct": 9.99,
+        "volumeRatio": 2.63,
+        "volume": 8983311,
+        "score": 62,
+        "setup": "Breakout"
+      },
+      {
+        "symbol": "DGATE",
+        "name": "DATAGATE BİLGİSAYAR MALZEMELERİ TİCARET A.Ş.",
+        "changePct": 0.68,
+        "volumeRatio": 2.61,
+        "volume": 1177191,
+        "score": 24,
         "setup": "Zayıf"
       },
       {
-        "symbol": "SAMAT",
-        "name": "SARAY MATBAACILIK KAĞITÇILIK KIRTASİYECİLİK TİCARET VE SANAYİ A.Ş.",
-        "changePct": 18.63,
-        "volumeRatio": 0.62,
-        "volume": 444050,
-        "score": 41,
+        "symbol": "HEDEF",
+        "name": "HEDEF HOLDİNG A.Ş.",
+        "changePct": -9.86,
+        "volumeRatio": 2.6,
+        "volume": 879433667,
+        "score": 26,
         "setup": "Zayıf"
       },
       {
-        "symbol": "ALTNY",
-        "name": "ALTINAY SAVUNMA TEKNOLOJİLERİ A.Ş.",
-        "changePct": 0.86,
-        "volumeRatio": 0.61,
-        "volume": 5264948,
-        "score": 46,
+        "symbol": "DEVA",
+        "name": "DEVA HOLDİNG A.Ş.",
+        "changePct": 2.79,
+        "volumeRatio": 2.57,
+        "volume": 495605,
+        "score": 48,
         "setup": "Zayıf"
+      },
+      {
+        "symbol": "ICBCT",
+        "name": "ICBC TURKEY BANK A.Ş.",
+        "changePct": -2.05,
+        "volumeRatio": 2.51,
+        "volume": 2660441,
+        "score": 22,
+        "setup": "Pozitif Uyumsuzluk"
+      },
+      {
+        "symbol": "IEYHO",
+        "name": "IŞIKLAR ENERJİ VE YAPI HOLDİNG A.Ş.",
+        "changePct": -1.41,
+        "volumeRatio": 2.49,
+        "volume": 71689765,
+        "score": 24,
+        "setup": "Pozitif Uyumsuzluk"
+      },
+      {
+        "symbol": "TURSG",
+        "name": "TÜRKİYE SİGORTA A.Ş.",
+        "changePct": 0.0,
+        "volumeRatio": 2.46,
+        "volume": 452070353,
+        "score": 25,
+        "setup": "Pozitif Uyumsuzluk"
       }
     ],
     "heatmap": [
       {
-        "symbol": "DOHOL",
-        "name": "DOĞAN ŞİRKETLER GRUBU HOLDİNG A.Ş.",
-        "changePct": 20.94,
-        "volumeRatio": 2.16,
-        "volume": 29509929,
-        "score": 57,
-        "setup": "Breakout"
-      },
-      {
         "symbol": "PGSUS",
         "name": "Pegasus Hava Taşımacılığı A.Ş.",
         "changePct": 3.89,
-        "volumeRatio": 0.21,
-        "volume": 1841657,
-        "score": 55,
-        "setup": "Zayıf"
+        "volumeRatio": 1.55,
+        "volume": 13812976,
+        "score": 64,
+        "setup": "Breakout"
       },
       {
-        "symbol": "INVES",
-        "name": "INVESTCO HOLDİNG A.Ş.",
-        "changePct": -3.68,
-        "volumeRatio": 0.03,
-        "volume": 899,
-        "score": 55,
-        "setup": "Pozitif Uyumsuzluk"
+        "symbol": "POLHO",
+        "name": "POLİSAN HOLDİNG A.Ş.",
+        "changePct": 9.99,
+        "volumeRatio": 2.63,
+        "volume": 8983311,
+        "score": 62,
+        "setup": "Breakout"
       },
       {
-        "symbol": "TOASO",
-        "name": "Tofaş Türk Otomobil Fabrikası A.Ş.",
-        "changePct": 5.2,
-        "volumeRatio": 0.31,
-        "volume": 1428923,
-        "score": 54,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "RTALB",
-        "name": "RTA LABORATUVARLARI BİYOLOJİK ÜRÜNLER İLAÇ VE MAKİNE SANAYİ TİCARET A.Ş.",
-        "changePct": 13.27,
-        "volumeRatio": 1.35,
-        "volume": 26737602,
-        "score": 53,
+        "symbol": "THYAO",
+        "name": "Türk Hava Yolları A.O.",
+        "changePct": 1.43,
+        "volumeRatio": 1.39,
+        "volume": 40813497,
+        "score": 58,
         "setup": "Zayıf"
       },
       {
         "symbol": "BRSAN",
         "name": "BORUSAN BİRLEŞİK BORU FABRİKALARI SANAYİ VE TİCARET A.Ş.",
-        "changePct": 3.82,
-        "volumeRatio": 0.19,
-        "volume": 270013,
+        "changePct": 2.32,
+        "volumeRatio": 0.87,
+        "volume": 1215120,
+        "score": 56,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "INVES",
+        "name": "INVESTCO HOLDİNG A.Ş.",
+        "changePct": -3.94,
+        "volumeRatio": 0.82,
+        "volume": 24738,
+        "score": 55,
+        "setup": "Pozitif Uyumsuzluk"
+      },
+      {
+        "symbol": "LILAK",
+        "name": "LİLA KAĞIT SANAYİ VE TİCARET A.Ş.",
+        "changePct": 2.8,
+        "volumeRatio": 1.8,
+        "volume": 2371365,
+        "score": 53,
+        "setup": "Pozitif Uyumsuzluk"
+      },
+      {
+        "symbol": "BIMAS",
+        "name": "BİM Birleşik Mağazalar A.Ş.",
+        "changePct": 2.0,
+        "volumeRatio": 1.51,
+        "volume": 14405146,
         "score": 53,
         "setup": "Zayıf"
       },
       {
-        "symbol": "PLTUR",
-        "name": "PLATFORM TURİZM TAŞIMACILIK GIDA İNŞAAT TEMİZLİK HİZMETLERİ SANAYİ VE TİCARET A.Ş.",
-        "changePct": 16.73,
-        "volumeRatio": 5.32,
-        "volume": 2392152,
-        "score": 52,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "ANGEN",
-        "name": "ANATOLİA TANI VE BİYOTEKNOLOJİ ÜRÜNLERİ ARAŞTIRMA GELİŞTİRME SANAYİ VE TİCARET A.Ş.",
-        "changePct": 9.97,
-        "volumeRatio": 2.89,
-        "volume": 6159622,
-        "score": 52,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "POLHO",
-        "name": "POLİSAN HOLDİNG A.Ş.",
-        "changePct": 9.49,
-        "volumeRatio": 0.62,
-        "volume": 2105646,
-        "score": 51,
+        "symbol": "CEMZY",
+        "name": "CEM ZEYTİN A.Ş.",
+        "changePct": 1.65,
+        "volumeRatio": 1.93,
+        "volume": 19055769,
+        "score": 53,
         "setup": "Zayıf"
       },
       {
         "symbol": "KRGYO",
         "name": "KÖRFEZ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-        "changePct": 3.52,
-        "volumeRatio": 0.15,
-        "volume": 2653656,
+        "changePct": 2.64,
+        "volumeRatio": 0.71,
+        "volume": 12274136,
+        "score": 52,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "IMASM",
+        "name": "İMAŞ MAKİNA SANAYİ A.Ş.",
+        "changePct": 4.08,
+        "volumeRatio": 1.53,
+        "volume": 20297856,
+        "score": 51,
+        "setup": "İzleme"
+      },
+      {
+        "symbol": "ARTMS",
+        "name": "ARTEMİS HALI A.Ş.",
+        "changePct": 6.62,
+        "volumeRatio": 1.19,
+        "volume": 689971,
+        "score": 50,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "PNSUT",
+        "name": "PINAR SÜT MAMÜLLERİ SANAYİİ A.Ş.",
+        "changePct": 1.74,
+        "volumeRatio": 1.61,
+        "volume": 1393322,
         "score": 49,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "THYAO",
-        "name": "Türk Hava Yolları A.O.",
-        "changePct": 1.05,
-        "volumeRatio": 0.13,
-        "volume": 3853122,
-        "score": 49,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "GSDHO",
-        "name": "GSD HOLDİNG A.Ş.",
-        "changePct": 1.02,
-        "volumeRatio": 0.07,
-        "volume": 406654,
-        "score": 47,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "GOZDE",
-        "name": "GÖZDE GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.",
-        "changePct": 7.09,
-        "volumeRatio": 0.7,
-        "volume": 368403,
-        "score": 46,
-        "setup": "Pozitif Uyumsuzluk"
-      },
-      {
-        "symbol": "ALCAR",
-        "name": "ALARKO CARRIER SANAYİ VE TİCARET A.Ş.",
-        "changePct": -0.88,
-        "volumeRatio": 0.1,
-        "volume": 3306,
-        "score": 46,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "ALTNY",
-        "name": "ALTINAY SAVUNMA TEKNOLOJİLERİ A.Ş.",
-        "changePct": 0.86,
-        "volumeRatio": 0.61,
-        "volume": 5264948,
-        "score": 46,
         "setup": "Zayıf"
       },
       {
         "symbol": "ENTRA",
         "name": "IC ENTERRA YENİLENEBİLİR ENERJİ A.Ş.",
-        "changePct": 0.44,
-        "volumeRatio": 0.1,
-        "volume": 730900,
-        "score": 46,
+        "changePct": 0.88,
+        "volumeRatio": 1.03,
+        "volume": 7346754,
+        "score": 49,
         "setup": "Sıkışma"
       },
       {
-        "symbol": "EUKYO",
-        "name": "EURO KAPİTAL YATIRIM ORTAKLIĞI A.Ş.",
-        "changePct": 0.11,
-        "volumeRatio": 0.1,
-        "volume": 34705,
-        "score": 46,
+        "symbol": "TAVHL",
+        "name": "TAV HAVALİMANLARI HOLDİNG A.Ş.",
+        "changePct": 0.7,
+        "volumeRatio": 1.28,
+        "volume": 3760832,
+        "score": 49,
+        "setup": "Pozitif Uyumsuzluk"
+      },
+      {
+        "symbol": "PETUN",
+        "name": "PINAR ENTEGRE ET VE UN SANAYİİ A.Ş.",
+        "changePct": 4.56,
+        "volumeRatio": 2.87,
+        "volume": 2357098,
+        "score": 48,
+        "setup": "Pozitif Uyumsuzluk"
+      },
+      {
+        "symbol": "DEVA",
+        "name": "DEVA HOLDİNG A.Ş.",
+        "changePct": 2.79,
+        "volumeRatio": 2.57,
+        "volume": 495605,
+        "score": 48,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "SANEL",
+        "name": "SAN-EL MÜHENDİSLİK ELEKTRİK TAAHHÜT SANAYİ VE TİCARET A.Ş.",
+        "changePct": 10.0,
+        "volumeRatio": 1.94,
+        "volume": 351071,
+        "score": 47,
         "setup": "Zayıf"
       },
       {
         "symbol": "KRTEK",
         "name": "KARSU TEKSTİL SANAYİİ VE TİCARET A.Ş.",
-        "changePct": 11.46,
-        "volumeRatio": 0.57,
-        "volume": 1036386,
-        "score": 45,
+        "changePct": 7.4,
+        "volumeRatio": 1.31,
+        "volume": 2370957,
+        "score": 47,
         "setup": "Pozitif Uyumsuzluk"
       },
       {
-        "symbol": "CCOLA",
-        "name": "COCA-COLA İÇECEK A.Ş.",
-        "changePct": -1.36,
-        "volumeRatio": 0.09,
-        "volume": 292241,
-        "score": 44,
+        "symbol": "OYAKC",
+        "name": "OYAK Çimento Fabrikaları A.Ş.",
+        "changePct": 4.14,
+        "volumeRatio": 1.61,
+        "volume": 13740457,
+        "score": 47,
         "setup": "Zayıf"
       },
       {
-        "symbol": "KARTN",
-        "name": "KARTONSAN KARTON SANAYİ VE TİCARET A.Ş.",
-        "changePct": -7.97,
-        "volumeRatio": 0.13,
-        "volume": 166142,
-        "score": 43,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "GMTAS",
-        "name": "GİMAT MAĞAZACILIK SANAYİ VE TİCARET A.Ş.",
-        "changePct": -0.66,
-        "volumeRatio": 0.01,
-        "volume": 22059,
-        "score": 43,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "ANSGR",
-        "name": "ANADOLU ANONİM TÜRK SİGORTA ŞİRKETİ",
-        "changePct": 6.25,
-        "volumeRatio": 0.32,
-        "volume": 737343,
-        "score": 42,
+        "symbol": "GWIND",
+        "name": "GALATA WIND ENERJİ A.Ş.",
+        "changePct": 3.87,
+        "volumeRatio": 4.68,
+        "volume": 5409276,
+        "score": 47,
         "setup": "Pozitif Uyumsuzluk"
       },
       {
         "symbol": "ALARK",
         "name": "Alarko Holding A.Ş.",
-        "changePct": 2.44,
-        "volumeRatio": 0.11,
-        "volume": 321963,
-        "score": 42,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "AGESA",
-        "name": "AGESA HAYAT VE EMEKLİLİK A.Ş.",
-        "changePct": 1.36,
-        "volumeRatio": 0.13,
-        "volume": 20823,
-        "score": 42,
+        "changePct": 2.15,
+        "volumeRatio": 1.02,
+        "volume": 2980398,
+        "score": 47,
         "setup": "Zayıf"
       },
       {
         "symbol": "CIMSA",
         "name": "ÇİMSA ÇİMENTO SANAYİ VE TİCARET A.Ş.",
-        "changePct": 1.09,
-        "volumeRatio": 0.08,
-        "volume": 322049,
+        "changePct": 0.99,
+        "volumeRatio": 1.15,
+        "volume": 4584370,
+        "score": 47,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "GSDHO",
+        "name": "GSD HOLDİNG A.Ş.",
+        "changePct": 0.51,
+        "volumeRatio": 0.88,
+        "volume": 4812840,
+        "score": 47,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "SAMAT",
+        "name": "SARAY MATBAACILIK KAĞITÇILIK KIRTASİYECİLİK TİCARET VE SANAYİ A.Ş.",
+        "changePct": 9.8,
+        "volumeRatio": 2.28,
+        "volume": 1639449,
+        "score": 46,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "DENGE",
+        "name": "DENGE YATIRIM HOLDİNG A.Ş.",
+        "changePct": 2.96,
+        "volumeRatio": 1.92,
+        "volume": 29291898,
+        "score": 46,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "DUNYH",
+        "name": "DÜNYA HOLDİNG A.Ş.",
+        "changePct": 0.0,
+        "volumeRatio": 0.0,
+        "volume": 0,
+        "score": 46,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "IZENR",
+        "name": "İZDEMİR ENERJİ ELEKTRİK ÜRETİM A.Ş.",
+        "changePct": 5.9,
+        "volumeRatio": 3.13,
+        "volume": 28119000,
+        "score": 45,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "CCOLA",
+        "name": "COCA-COLA İÇECEK A.Ş.",
+        "changePct": -1.98,
+        "volumeRatio": 1.89,
+        "volume": 6378160,
+        "score": 45,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "EUKYO",
+        "name": "EURO KAPİTAL YATIRIM ORTAKLIĞI A.Ş.",
+        "changePct": 0.79,
+        "volumeRatio": 0.78,
+        "volume": 263155,
+        "score": 45,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "ULUFA",
+        "name": "ULUSAL FAKTORİNG A.Ş.",
+        "changePct": 0.0,
+        "volumeRatio": 1.1,
+        "volume": 9584742,
+        "score": 45,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "DGNMO",
+        "name": "DOĞANLAR MOBİLYA GRUBU İMALAT SANAYİ VE TİCARET A.Ş.",
+        "changePct": 9.86,
+        "volumeRatio": 1.66,
+        "volume": 6933920,
+        "score": 44,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "BALSU",
+        "name": "BALSU GIDA SANAYİ VE TİCARET A.Ş.",
+        "changePct": 4.1,
+        "volumeRatio": 1.58,
+        "volume": 25488974,
+        "score": 44,
+        "setup": "Pozitif Uyumsuzluk"
+      },
+      {
+        "symbol": "KZGYO",
+        "name": "KUZUGRUP GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+        "changePct": -2.79,
+        "volumeRatio": 0.81,
+        "volume": 633273,
+        "score": 44,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "BLUME",
+        "name": "BLUME METAL KİMYA A.Ş.",
+        "changePct": 2.7,
+        "volumeRatio": 0.83,
+        "volume": 5526454,
+        "score": 44,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "ASELS",
+        "name": "ASELSAN Elektronik Sanayi ve Ticaret A.Ş.",
+        "changePct": -1.55,
+        "volumeRatio": 1.53,
+        "volume": 47389964,
+        "score": 44,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "OZGYO",
+        "name": "ÖZDERİCİ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+        "changePct": 0.72,
+        "volumeRatio": 1.13,
+        "volume": 5784362,
+        "score": 44,
+        "setup": "Pozitif Uyumsuzluk"
+      },
+      {
+        "symbol": "HUBVC",
+        "name": "HUB GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.",
+        "changePct": -0.49,
+        "volumeRatio": 0.67,
+        "volume": 571357,
+        "score": 44,
+        "setup": "Pozitif Uyumsuzluk"
+      },
+      {
+        "symbol": "EYGYO",
+        "name": "EYG GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+        "changePct": 0.0,
+        "volumeRatio": 0.97,
+        "volume": 2200934,
+        "score": 44,
+        "setup": "Sıkışma"
+      },
+      {
+        "symbol": "HATSN",
+        "name": "HAT-SAN GEMİ İNŞAA BAKIM ONARIM DENİZ NAKLİYAT SANAYİ VE TİCARET A.Ş.",
+        "changePct": 9.98,
+        "volumeRatio": 2.18,
+        "volume": 2971396,
+        "score": 43,
+        "setup": "Sıkışma"
+      },
+      {
+        "symbol": "YKSLN",
+        "name": "YÜKSELEN ÇELİK A.Ş.",
+        "changePct": 9.49,
+        "volumeRatio": 4.03,
+        "volume": 38535767,
+        "score": 43,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "MAKIM",
+        "name": "MAKİM MAKİNA TEKNOLOJİLERİ SANAYİ VE TİCARET A.Ş.",
+        "changePct": 2.96,
+        "volumeRatio": 1.91,
+        "volume": 2459601,
+        "score": 43,
+        "setup": "Pozitif Uyumsuzluk"
+      },
+      {
+        "symbol": "VERUS",
+        "name": "VERUSA HOLDİNG A.Ş.",
+        "changePct": -2.78,
+        "volumeRatio": 1.22,
+        "volume": 60098,
+        "score": 43,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "ERSU",
+        "name": "ERSU MEYVE VE GIDA SANAYİ A.Ş.",
+        "changePct": -2.78,
+        "volumeRatio": 1.45,
+        "volume": 402724,
+        "score": 43,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "OZKGY",
+        "name": "ÖZAK GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+        "changePct": 1.4,
+        "volumeRatio": 2.27,
+        "volume": 4217346,
+        "score": 43,
+        "setup": "Pozitif Uyumsuzluk"
+      },
+      {
+        "symbol": "GMTAS",
+        "name": "GİMAT MAĞAZACILIK SANAYİ VE TİCARET A.Ş.",
+        "changePct": -0.7,
+        "volumeRatio": 0.55,
+        "volume": 899927,
+        "score": 43,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "MSGYO",
+        "name": "MİSTRAL GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+        "changePct": 0.0,
+        "volumeRatio": 0.34,
+        "volume": 560006,
+        "score": 43,
+        "setup": "Pozitif Uyumsuzluk"
+      },
+      {
+        "symbol": "PLTUR",
+        "name": "PLATFORM TURİZM TAŞIMACILIK GIDA İNŞAAT TEMİZLİK HİZMETLERİ SANAYİ VE TİCARET A.Ş.",
+        "changePct": 9.95,
+        "volumeRatio": 1.49,
+        "volume": 669436,
+        "score": 42,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "HDFGS",
+        "name": "HEDEF GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.",
+        "changePct": -9.93,
+        "volumeRatio": 2.13,
+        "volume": 288059363,
+        "score": 42,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "KAREL",
+        "name": "KAREL ELEKTRONİK SANAYİ VE TİCARET A.Ş.",
+        "changePct": 6.82,
+        "volumeRatio": 2.18,
+        "volume": 12244054,
         "score": 42,
         "setup": "Zayıf"
       },
       {
         "symbol": "AKFIS",
         "name": "AKFEN İNŞAAT TURİZM VE TİCARET A.Ş.",
-        "changePct": -0.96,
-        "volumeRatio": 0.1,
-        "volume": 1158144,
+        "changePct": -4.85,
+        "volumeRatio": 0.75,
+        "volume": 8673803,
         "score": 42,
         "setup": "Zayıf"
       },
       {
-        "symbol": "OZGYO",
-        "name": "ÖZDERİCİ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-        "changePct": -0.72,
-        "volumeRatio": 0.04,
-        "volume": 205447,
+        "symbol": "KGYO",
+        "name": "KORAY GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+        "changePct": 4.24,
+        "volumeRatio": 2.35,
+        "volume": 51136583,
+        "score": 42,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "ANSGR",
+        "name": "ANADOLU ANONİM TÜRK SİGORTA ŞİRKETİ",
+        "changePct": 2.85,
+        "volumeRatio": 2.76,
+        "volume": 6382658,
         "score": 42,
         "setup": "Pozitif Uyumsuzluk"
       },
       {
-        "symbol": "SAMAT",
-        "name": "SARAY MATBAACILIK KAĞITÇILIK KIRTASİYECİLİK TİCARET VE SANAYİ A.Ş.",
-        "changePct": 18.63,
-        "volumeRatio": 0.62,
-        "volume": 444050,
-        "score": 41,
+        "symbol": "ARSAN",
+        "name": "ARSAN HOLDİNG A.Ş.",
+        "changePct": -2.84,
+        "volumeRatio": 0.59,
+        "volume": 6368081,
+        "score": 42,
         "setup": "Zayıf"
       },
       {
-        "symbol": "BALSU",
-        "name": "BALSU GIDA SANAYİ VE TİCARET A.Ş.",
-        "changePct": 8.03,
-        "volumeRatio": 0.31,
-        "volume": 4914689,
-        "score": 41,
-        "setup": "Sıkışma"
-      },
-      {
-        "symbol": "ULUUN",
-        "name": "ULUSOY UN SANAYİ VE TİCARET A.Ş.",
-        "changePct": 4.32,
-        "volumeRatio": 0.51,
-        "volume": 1698363,
-        "score": 41,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "GWIND",
-        "name": "GALATA WIND ENERJİ A.Ş.",
-        "changePct": 4.28,
-        "volumeRatio": 0.4,
-        "volume": 463904,
-        "score": 41,
+        "symbol": "AFYON",
+        "name": "AFYON ÇİMENTO SANAYİ T.A.Ş.",
+        "changePct": 2.42,
+        "volumeRatio": 0.83,
+        "volume": 1174881,
+        "score": 42,
         "setup": "Pozitif Uyumsuzluk"
       },
       {
         "symbol": "IZMDC",
         "name": "İZMİR DEMİR ÇELİK SANAYİ A.Ş.",
-        "changePct": 1.56,
-        "volumeRatio": 0.07,
-        "volume": 381610,
-        "score": 41,
+        "changePct": 1.87,
+        "volumeRatio": 0.64,
+        "volume": 3444978,
+        "score": 42,
         "setup": "Zayıf"
-      },
-      {
-        "symbol": "EYGYO",
-        "name": "EYG GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-        "changePct": 0.0,
-        "volumeRatio": 0.2,
-        "volume": 444439,
-        "score": 41,
-        "setup": "Sıkışma"
-      },
-      {
-        "symbol": "ARTMS",
-        "name": "ARTEMİS HALI A.Ş.",
-        "changePct": 4.93,
-        "volumeRatio": 0.24,
-        "volume": 139779,
-        "score": 40,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "VERUS",
-        "name": "VERUSA HOLDİNG A.Ş.",
-        "changePct": -3.12,
-        "volumeRatio": 0.12,
-        "volume": 5712,
-        "score": 40,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "LILAK",
-        "name": "LİLA KAĞIT SANAYİ VE TİCARET A.Ş.",
-        "changePct": 1.94,
-        "volumeRatio": 0.19,
-        "volume": 246017,
-        "score": 40,
-        "setup": "Pozitif Uyumsuzluk"
       },
       {
         "symbol": "ISDMR",
         "name": "İSKENDERUN DEMİR VE ÇELİK A.Ş.",
-        "changePct": 1.56,
-        "volumeRatio": 0.13,
-        "volume": 168199,
+        "changePct": 0.58,
+        "volumeRatio": 1.46,
+        "volume": 1885889,
+        "score": 42,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "KORDS",
+        "name": "KORDSA TEKNİK TEKSTİL A.Ş.",
+        "changePct": 0.0,
+        "volumeRatio": 1.98,
+        "volume": 32849943,
+        "score": 42,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "TGSAS",
+        "name": "TGS DIŞ TİCARET A.Ş.",
+        "changePct": 7.68,
+        "volumeRatio": 1.45,
+        "volume": 1377844,
+        "score": 41,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "KIMMR",
+        "name": "ERSAN ALIŞVERİŞ HİZMETLERİ VE GIDA SANAYİ TİCARET A.Ş.",
+        "changePct": 2.63,
+        "volumeRatio": 1.1,
+        "volume": 926946,
+        "score": 41,
+        "setup": "Pozitif Uyumsuzluk"
+      },
+      {
+        "symbol": "ALCAR",
+        "name": "ALARKO CARRIER SANAYİ VE TİCARET A.Ş.",
+        "changePct": -2.13,
+        "volumeRatio": 0.98,
+        "volume": 31245,
+        "score": 41,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "LIDFA",
+        "name": "LİDER FAKTORİNG A.Ş.",
+        "changePct": 1.34,
+        "volumeRatio": 1.07,
+        "volume": 5757778,
+        "score": 41,
+        "setup": "Pozitif Uyumsuzluk"
+      },
+      {
+        "symbol": "OFSYM",
+        "name": "OFİS YEM GIDA SANAYİ TİCARET A.Ş.",
+        "changePct": 5.44,
+        "volumeRatio": 2.74,
+        "volume": 654620,
         "score": 40,
         "setup": "Zayıf"
       },
       {
-        "symbol": "BIMAS",
-        "name": "BİM Birleşik Mağazalar A.Ş.",
-        "changePct": -0.45,
-        "volumeRatio": 0.11,
-        "volume": 1092866,
+        "symbol": "PSDTC",
+        "name": "PERGAMON STATUS DIŞ TİCARET A.Ş.",
+        "changePct": 2.6,
+        "volumeRatio": 3.15,
+        "volume": 1486057,
         "score": 40,
         "setup": "Zayıf"
       },
       {
-        "symbol": "ULUSE",
-        "name": "ULUSOY ELEKTRİK İMALAT TAAHHÜT VE TİCARET A.Ş.",
-        "changePct": 12.41,
-        "volumeRatio": 0.49,
-        "volume": 55294,
+        "symbol": "ATATP",
+        "name": "ATP YAZILIM VE TEKNOLOJİ A.Ş.",
+        "changePct": -2.06,
+        "volumeRatio": 0.77,
+        "volume": 468331,
+        "score": 40,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "HATEK",
+        "name": "HATEKS HATAY TEKSTİL İŞLETMELERİ A.Ş.",
+        "changePct": 1.67,
+        "volumeRatio": 1.12,
+        "volume": 295653,
+        "score": 40,
+        "setup": "Pozitif Uyumsuzluk"
+      },
+      {
+        "symbol": "ALTNY",
+        "name": "ALTINAY SAVUNMA TEKNOLOJİLERİ A.Ş.",
+        "changePct": -1.33,
+        "volumeRatio": 1.04,
+        "volume": 8894787,
+        "score": 40,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "ORGE",
+        "name": "ORGE ENERJİ ELEKTRİK TAAHHÜT A.Ş.",
+        "changePct": -0.06,
+        "volumeRatio": 0.71,
+        "volume": 2969944,
+        "score": 40,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "PATEK",
+        "name": "PASİFİK TEKNOLOJİ A.Ş.",
+        "changePct": 3.59,
+        "volumeRatio": 1.88,
+        "volume": 26140995,
         "score": 39,
         "setup": "Zayıf"
       },
       {
-        "symbol": "IZENR",
-        "name": "İZDEMİR ENERJİ ELEKTRİK ÜRETİM A.Ş.",
-        "changePct": 6.18,
-        "volumeRatio": 0.51,
-        "volume": 4554102,
+        "symbol": "PAMEL",
+        "name": "PAMEL YENİLENEBİLİR ELEKTRİK ÜRETİM A.Ş.",
+        "changePct": 3.17,
+        "volumeRatio": 1.11,
+        "volume": 162812,
         "score": 39,
         "setup": "Zayıf"
       },
       {
-        "symbol": "CEMZY",
-        "name": "CEM ZEYTİN A.Ş.",
-        "changePct": -4.43,
-        "volumeRatio": 0.26,
-        "volume": 2589552,
-        "score": 39,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "KERVN",
-        "name": "KERVANSARAY YATIRIM HOLDİNG A.Ş.",
-        "changePct": 4.21,
-        "volumeRatio": 0.06,
-        "volume": 21624,
-        "score": 39,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "PETUN",
-        "name": "PINAR ENTEGRE ET VE UN SANAYİİ A.Ş.",
-        "changePct": 2.96,
-        "volumeRatio": 0.25,
-        "volume": 201059,
+        "symbol": "MOGAN",
+        "name": "MOGAN ENERJİ YATIRIM HOLDİNG A.Ş.",
+        "changePct": 0.91,
+        "volumeRatio": 1.12,
+        "volume": 5827923,
         "score": 39,
         "setup": "Pozitif Uyumsuzluk"
       },
       {
-        "symbol": "DEVA",
-        "name": "DEVA HOLDİNG A.Ş.",
-        "changePct": 2.56,
-        "volumeRatio": 0.2,
-        "volume": 38099,
+        "symbol": "MIATK",
+        "name": "MİA TEKNOLOJİ A.Ş.",
+        "changePct": -0.54,
+        "volumeRatio": 0.82,
+        "volume": 8890637,
         "score": 39,
-        "setup": "Zayıf"
+        "setup": "Sıkışma"
       },
       {
-        "symbol": "BRYAT",
-        "name": "BORUSAN YATIRIM VE PAZARLAMA A.Ş.",
-        "changePct": 1.02,
-        "volumeRatio": 0.37,
-        "volume": 16104,
+        "symbol": "AEFES",
+        "name": "ANADOLU EFES BİRACILIK VE MALT SANAYİİ A.Ş.",
+        "changePct": 0.19,
+        "volumeRatio": 0.76,
+        "volume": 19767264,
         "score": 39,
         "setup": "Pozitif Uyumsuzluk"
       },
       {
-        "symbol": "KRPLS",
-        "name": "KOROPLAST TEMİZLİK AMBALAJ ÜRÜNLERİ SANAYİ VE DIŞ TİCARET A.Ş.",
-        "changePct": -0.86,
-        "volumeRatio": 0.06,
-        "volume": 160342,
+        "symbol": "ASGYO",
+        "name": "ASCE GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+        "changePct": 0.12,
+        "volumeRatio": 0.57,
+        "volume": 489199,
         "score": 39,
         "setup": "Zayıf"
       },
       {
-        "symbol": "MSGYO",
-        "name": "MİSTRAL GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-        "changePct": -0.7,
-        "volumeRatio": 0.11,
-        "volume": 178073,
+        "symbol": "AGESA",
+        "name": "AGESA HAYAT VE EMEKLİLİK A.Ş.",
+        "changePct": 0.1,
+        "volumeRatio": 1.46,
+        "volume": 234788,
         "score": 39,
-        "setup": "Pozitif Uyumsuzluk"
+        "setup": "Zayıf"
       },
       {
         "symbol": "ISATR",
@@ -1030,285 +1273,42 @@
         "setup": "Zayıf"
       },
       {
-        "symbol": "DGNMO",
-        "name": "DOĞANLAR MOBİLYA GRUBU İMALAT SANAYİ VE TİCARET A.Ş.",
-        "changePct": 20.12,
-        "volumeRatio": 0.91,
-        "volume": 3814667,
+        "symbol": "KARTN",
+        "name": "KARTONSAN KARTON SANAYİ VE TİCARET A.Ş.",
+        "changePct": -9.44,
+        "volumeRatio": 0.83,
+        "volume": 1058661,
         "score": 38,
         "setup": "Zayıf"
       },
       {
-        "symbol": "PAMEL",
-        "name": "PAMEL YENİLENEBİLİR ELEKTRİK ÜRETİM A.Ş.",
-        "changePct": 10.04,
-        "volumeRatio": 0.51,
-        "volume": 74442,
-        "score": 38,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "EMNIS",
-        "name": "EMİNİŞ AMBALAJ SANAYİ VE TİCARET A.Ş.",
-        "changePct": 5.25,
-        "volumeRatio": 0.16,
-        "volume": 451,
-        "score": 38,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "BLUME",
-        "name": "BLUME METAL KİMYA A.Ş.",
-        "changePct": 2.44,
-        "volumeRatio": 0.07,
-        "volume": 477527,
-        "score": 38,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "PNSUT",
-        "name": "PINAR SÜT MAMÜLLERİ SANAYİİ A.Ş.",
-        "changePct": 1.49,
-        "volumeRatio": 0.16,
-        "volume": 138167,
-        "score": 38,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "LIDFA",
-        "name": "LİDER FAKTORİNG A.Ş.",
-        "changePct": 1.34,
-        "volumeRatio": 0.06,
-        "volume": 308070,
-        "score": 38,
-        "setup": "Pozitif Uyumsuzluk"
-      },
-      {
-        "symbol": "VBTYZ",
-        "name": "VBT YAZILIM A.Ş.",
-        "changePct": 0.59,
-        "volumeRatio": 0.02,
-        "volume": 21102,
-        "score": 38,
-        "setup": "Pozitif Uyumsuzluk"
-      },
-      {
-        "symbol": "KORDS",
-        "name": "KORDSA TEKNİK TEKSTİL A.Ş.",
-        "changePct": 0.45,
-        "volumeRatio": 0.03,
-        "volume": 548064,
+        "symbol": "AKFYE",
+        "name": "AKFEN YENİLENEBİLİR ENERJİ A.Ş.",
+        "changePct": 1.53,
+        "volumeRatio": 0.77,
+        "volume": 15353122,
         "score": 38,
         "setup": "Sıkışma"
       },
       {
-        "symbol": "ORGE",
-        "name": "ORGE ENERJİ ELEKTRİK TAAHHÜT A.Ş.",
-        "changePct": -0.29,
-        "volumeRatio": 0.03,
-        "volume": 111130,
+        "symbol": "KRPLS",
+        "name": "KOROPLAST TEMİZLİK AMBALAJ ÜRÜNLERİ SANAYİ VE DIŞ TİCARET A.Ş.",
+        "changePct": -1.05,
+        "volumeRatio": 0.76,
+        "volume": 1988354,
         "score": 38,
         "setup": "Zayıf"
       },
       {
-        "symbol": "TUPRS",
-        "name": "Türkiye Petrol Rafinerileri A.Ş.",
-        "changePct": 0.0,
-        "volumeRatio": 0.09,
-        "volume": 1613341,
+        "symbol": "MGROS",
+        "name": "Migros Ticaret A.Ş.",
+        "changePct": 1.02,
+        "volumeRatio": 1.31,
+        "volume": 3346791,
         "score": 38,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "HATSN",
-        "name": "HAT-SAN GEMİ İNŞAA BAKIM ONARIM DENİZ NAKLİYAT SANAYİ VE TİCARET A.Ş.",
-        "changePct": 20.96,
-        "volumeRatio": 0.19,
-        "volume": 255646,
-        "score": 37,
-        "setup": "Sıkışma"
-      },
-      {
-        "symbol": "OYAKC",
-        "name": "OYAK Çimento Fabrikaları A.Ş.",
-        "changePct": 3.9,
-        "volumeRatio": 0.08,
-        "volume": 648642,
-        "score": 37,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "QNBFK",
-        "name": "QNB FİNANSAL KİRALAMA A.Ş.",
-        "changePct": -3.0,
-        "volumeRatio": 0.06,
-        "volume": 1521,
-        "score": 37,
         "setup": "Pozitif Uyumsuzluk"
-      },
-      {
-        "symbol": "AHSGY",
-        "name": "AHES GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-        "changePct": 1.77,
-        "volumeRatio": 0.24,
-        "volume": 1070037,
-        "score": 37,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "BOSSA",
-        "name": "BOSSA TİCARET VE SANAYİ İŞLETMELERİ T.A.Ş.",
-        "changePct": -1.71,
-        "volumeRatio": 0.21,
-        "volume": 37493,
-        "score": 37,
-        "setup": "Pozitif Uyumsuzluk"
-      },
-      {
-        "symbol": "EGPRO",
-        "name": "EGE PROFİL TİCARET VE SANAYİ A.Ş.",
-        "changePct": -1.45,
-        "volumeRatio": 0.05,
-        "volume": 34644,
-        "score": 37,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "TABGD",
-        "name": "TAB GIDA SANAYİ VE TİCARET A.Ş.",
-        "changePct": -1.33,
-        "volumeRatio": 0.09,
-        "volume": 40792,
-        "score": 37,
-        "setup": "Pozitif Uyumsuzluk"
-      },
-      {
-        "symbol": "NTGAZ",
-        "name": "NATURELGAZ SANAYİ VE TİCARET A.Ş.",
-        "changePct": 1.14,
-        "volumeRatio": 0.09,
-        "volume": 275664,
-        "score": 37,
-        "setup": "Pozitif Uyumsuzluk"
-      },
-      {
-        "symbol": "INFO",
-        "name": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
-        "changePct": -1.01,
-        "volumeRatio": 0.26,
-        "volume": 77329536,
-        "score": 37,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "ULUFA",
-        "name": "ULUSAL FAKTORİNG A.Ş.",
-        "changePct": -0.72,
-        "volumeRatio": 0.05,
-        "volume": 476414,
-        "score": 37,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "ASELS",
-        "name": "ASELSAN Elektronik Sanayi ve Ticaret A.Ş.",
-        "changePct": -0.71,
-        "volumeRatio": 0.12,
-        "volume": 3590442,
-        "score": 37,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "AEFES",
-        "name": "ANADOLU EFES BİRACILIK VE MALT SANAYİİ A.Ş.",
-        "changePct": -0.39,
-        "volumeRatio": 0.12,
-        "volume": 3162178,
-        "score": 37,
-        "setup": "Pozitif Uyumsuzluk"
-      },
-      {
-        "symbol": "TRGYO",
-        "name": "TORUNLAR GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-        "changePct": -0.06,
-        "volumeRatio": 0.05,
-        "volume": 64781,
-        "score": 37,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "SANEL",
-        "name": "SAN-EL MÜHENDİSLİK ELEKTRİK TAAHHÜT SANAYİ VE TİCARET A.Ş.",
-        "changePct": 9.3,
-        "volumeRatio": 0.39,
-        "volume": 71119,
-        "score": 36,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "ERSU",
-        "name": "ERSU MEYVE VE GIDA SANAYİ A.Ş.",
-        "changePct": -3.89,
-        "volumeRatio": 0.1,
-        "volume": 28481,
-        "score": 36,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "HALKB",
-        "name": "TÜRKİYE HALK BANKASI A.Ş.",
-        "changePct": -2.85,
-        "volumeRatio": 0.12,
-        "volume": 1683861,
-        "score": 36,
-        "setup": "Pozitif Uyumsuzluk"
-      },
-      {
-        "symbol": "AKYHO",
-        "name": "AKDENİZ YATIRIM HOLDİNG A.Ş.",
-        "changePct": -2.6,
-        "volumeRatio": 0.06,
-        "volume": 137792,
-        "score": 36,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "MOBTL",
-        "name": "MOBİLTEL İLETİŞİM HİZMETLERİ SANAYİ VE TİCARET A.Ş.",
-        "changePct": -1.76,
-        "volumeRatio": 0.01,
-        "volume": 42530,
-        "score": 36,
-        "setup": "Pozitif Uyumsuzluk"
-      },
-      {
-        "symbol": "BTCIM",
-        "name": "BATIÇİM BATI ANADOLU SANAYİ VE TİCARET A.Ş.",
-        "changePct": 1.67,
-        "volumeRatio": 0.07,
-        "volume": 10469316,
-        "score": 36,
-        "setup": "Pozitif Uyumsuzluk"
-      },
-      {
-        "symbol": "KIMMR",
-        "name": "ERSAN ALIŞVERİŞ HİZMETLERİ VE GIDA SANAYİ TİCARET A.Ş.",
-        "changePct": 0.97,
-        "volumeRatio": 0.25,
-        "volume": 213542,
-        "score": 36,
-        "setup": "Pozitif Uyumsuzluk"
-      },
-      {
-        "symbol": "BNTAS",
-        "name": "BANTAŞ BANDIRMA AMBALAJ SANAYİ VE TİCARET A.Ş.",
-        "changePct": -0.41,
-        "volumeRatio": 0.04,
-        "volume": 54804,
-        "score": 36,
-        "setup": "Zayıf"
       }
     ]
   },
-  "updatedAt": "2026-12-16 07:49:23"
+  "updatedAt": "2026-12-16 23:17:35"
 }
