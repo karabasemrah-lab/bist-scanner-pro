@@ -6,7 +6,7 @@
     "positivePct": 40,
     "trendPct": 1,
     "breakouts": 1,
-    "distribution": 318,
+    "distribution": 317,
     "reasons": [
       {
         "name": "Pozitif kapanış oranı",
@@ -31,13 +31,13 @@
     ]
   },
   "breadth": {
-    "total": 528,
-    "advancing": 210,
-    "declining": 271,
+    "total": 526,
+    "advancing": 209,
+    "declining": 270,
     "unchanged": 47,
     "advancePct": 40,
     "aboveEmaPct": 1,
-    "volumeSpikePct": 15,
+    "volumeSpikePct": 14,
     "strongPct": 0
   },
   "marketLists": {
@@ -92,18 +92,9 @@
         "name": "KOLEKSİYON MOBİLYA SANAYİ A.Ş.",
         "changePct": 7.47,
         "volumeRatio": 1.52,
-        "volume": 2118726,
+        "volume": 2128755,
         "score": 57,
         "setup": "Sıkışma"
-      },
-      {
-        "symbol": "BAHKM",
-        "name": "BAHADIR KİMYA SANAYİ VE TİCARET A.Ş.",
-        "changePct": 6.71,
-        "volumeRatio": 1.01,
-        "volume": 1302424,
-        "score": 49,
-        "setup": "Zayıf"
       },
       {
         "symbol": "BMSTL",
@@ -221,25 +212,25 @@
         "volume": 21722565,
         "score": 31,
         "setup": "Pozitif Uyumsuzluk"
+      },
+      {
+        "symbol": "EMNIS",
+        "name": "EMİNİŞ AMBALAJ SANAYİ VE TİCARET A.Ş.",
+        "changePct": 4.58,
+        "volumeRatio": 0.4,
+        "volume": 1133,
+        "score": 43,
+        "setup": "Zayıf"
       }
     ],
     "decliners": [
-      {
-        "symbol": "DUNYH",
-        "name": "DÜNYA HOLDİNG A.Ş.",
-        "changePct": -90.01,
-        "volumeRatio": 0.0,
-        "volume": 2976454,
-        "score": 12,
-        "setup": "Zayıf"
-      },
       {
         "symbol": "BIOEN",
         "name": "BİOTREND ÇEVRE VE ENERJİ YATIRIMLARI A.Ş.",
         "changePct": -10.0,
         "volumeRatio": 2.09,
         "volume": 7008239,
-        "score": 32,
+        "score": 33,
         "setup": "Zayıf"
       },
       {
@@ -354,8 +345,8 @@
         "symbol": "DOGUB",
         "name": "DOĞUSAN BORU SANAYİ VE TİCARET A.Ş.",
         "changePct": -8.28,
-        "volumeRatio": 0.87,
-        "volume": 490401,
+        "volumeRatio": 0.88,
+        "volume": 494681,
         "score": 21,
         "setup": "Zayıf"
       },
@@ -400,8 +391,17 @@
         "name": "METRO YATIRIM ORTAKLIĞI A.Ş.",
         "changePct": -6.45,
         "volumeRatio": 2.35,
-        "volume": 258114,
+        "volume": 258212,
         "score": 31,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "ALVES",
+        "name": "ALVES KABLO SANAYİ VE TİCARET A.Ş.",
+        "changePct": -6.45,
+        "volumeRatio": 1.95,
+        "volume": 11091404,
+        "score": 15,
         "setup": "Zayıf"
       }
     ],
@@ -437,9 +437,9 @@
         "symbol": "ZRGYO",
         "name": "ZİRAAT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
         "changePct": -0.94,
-        "volumeRatio": 5.0,
-        "volume": 2955123,
-        "score": 30,
+        "volumeRatio": 5.73,
+        "volume": 3384762,
+        "score": 29,
         "setup": "Zayıf"
       },
       {
@@ -484,7 +484,7 @@
         "changePct": 1.33,
         "volumeRatio": 4.38,
         "volume": 2904209,
-        "score": 38,
+        "score": 39,
         "setup": "Zayıf"
       },
       {
@@ -593,7 +593,7 @@
         "name": "KOLEKSİYON MOBİLYA SANAYİ A.Ş.",
         "changePct": 7.47,
         "volumeRatio": 1.52,
-        "volume": 2118726,
+        "volume": 2128755,
         "score": 57,
         "setup": "Sıkışma"
       },
@@ -629,7 +629,7 @@
         "name": "Türk Hava Yolları A.O.",
         "changePct": 2.04,
         "volumeRatio": 0.83,
-        "volume": 23929447,
+        "volume": 24009138,
         "score": 54,
         "setup": "Zayıf"
       },
@@ -688,21 +688,12 @@
         "setup": "Zayıf"
       },
       {
-        "symbol": "BAHKM",
-        "name": "BAHADIR KİMYA SANAYİ VE TİCARET A.Ş.",
-        "changePct": 6.71,
-        "volumeRatio": 1.01,
-        "volume": 1302424,
-        "score": 49,
-        "setup": "Zayıf"
-      },
-      {
         "symbol": "TOASO",
         "name": "Tofaş Türk Otomobil Fabrikası A.Ş.",
         "changePct": 0.26,
         "volumeRatio": 0.9,
         "volume": 4202999,
-        "score": 49,
+        "score": 50,
         "setup": "Zayıf"
       },
       {
@@ -736,10 +727,19 @@
         "symbol": "CCOLA",
         "name": "COCA-COLA İÇECEK A.Ş.",
         "changePct": 0.12,
-        "volumeRatio": 0.65,
-        "volume": 2257003,
+        "volumeRatio": 0.7,
+        "volume": 2430915,
         "score": 48,
         "setup": "Zayıf"
+      },
+      {
+        "symbol": "FORTE",
+        "name": "FORTE BİLGİ İLETİŞİM TEKNOLOJİLERİ VE SAVUNMA SANAYİ A.Ş.",
+        "changePct": 0.0,
+        "volumeRatio": 2.21,
+        "volume": 893223,
+        "score": 48,
+        "setup": "Sıkışma"
       },
       {
         "symbol": "TARKM",
@@ -791,18 +791,9 @@
         "name": "ASELSAN Elektronik Sanayi ve Ticaret A.Ş.",
         "changePct": 2.24,
         "volumeRatio": 0.87,
-        "volume": 27564728,
+        "volume": 27598607,
         "score": 46,
         "setup": "Zayıf"
-      },
-      {
-        "symbol": "GARAN",
-        "name": "Türkiye Garanti Bankası A.Ş.",
-        "changePct": 0.79,
-        "volumeRatio": 0.81,
-        "volume": 19891192,
-        "score": 46,
-        "setup": "Pozitif Uyumsuzluk"
       },
       {
         "symbol": "ALTNY",
@@ -814,13 +805,13 @@
         "setup": "Zayıf"
       },
       {
-        "symbol": "FORTE",
-        "name": "FORTE BİLGİ İLETİŞİM TEKNOLOJİLERİ VE SAVUNMA SANAYİ A.Ş.",
+        "symbol": "DUNYH",
+        "name": "DÜNYA HOLDİNG A.Ş.",
         "changePct": 0.0,
-        "volumeRatio": 2.21,
-        "volume": 893223,
+        "volumeRatio": 0.0,
+        "volume": 0,
         "score": 46,
-        "setup": "Sıkışma"
+        "setup": "Zayıf"
       },
       {
         "symbol": "AHGAZ",
@@ -837,15 +828,6 @@
         "changePct": 6.21,
         "volumeRatio": 2.77,
         "volume": 32698099,
-        "score": 45,
-        "setup": "Zayıf"
-      },
-      {
-        "symbol": "BLUME",
-        "name": "BLUME METAL KİMYA A.Ş.",
-        "changePct": -6.08,
-        "volumeRatio": 1.52,
-        "volume": 9983350,
         "score": 45,
         "setup": "Zayıf"
       },
@@ -868,11 +850,20 @@
         "setup": "Zayıf"
       },
       {
-        "symbol": "EMNIS",
-        "name": "EMİNİŞ AMBALAJ SANAYİ VE TİCARET A.Ş.",
-        "changePct": 4.58,
-        "volumeRatio": 0.4,
-        "volume": 1133,
+        "symbol": "GARAN",
+        "name": "Türkiye Garanti Bankası A.Ş.",
+        "changePct": 0.79,
+        "volumeRatio": 0.81,
+        "volume": 19891192,
+        "score": 45,
+        "setup": "Pozitif Uyumsuzluk"
+      },
+      {
+        "symbol": "BLUME",
+        "name": "BLUME METAL KİMYA A.Ş.",
+        "changePct": -6.08,
+        "volumeRatio": 1.52,
+        "volume": 9983350,
         "score": 44,
         "setup": "Zayıf"
       },
@@ -913,15 +904,6 @@
         "setup": "Zayıf"
       },
       {
-        "symbol": "CIMSA",
-        "name": "ÇİMSA ÇİMENTO SANAYİ VE TİCARET A.Ş.",
-        "changePct": 0.59,
-        "volumeRatio": 0.94,
-        "volume": 3807552,
-        "score": 44,
-        "setup": "Zayıf"
-      },
-      {
         "symbol": "MGROS",
         "name": "Migros Ticaret A.Ş.",
         "changePct": 0.24,
@@ -936,6 +918,15 @@
         "changePct": 4.88,
         "volumeRatio": 3.99,
         "volume": 1098915,
+        "score": 43,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "EMNIS",
+        "name": "EMİNİŞ AMBALAJ SANAYİ VE TİCARET A.Ş.",
+        "changePct": 4.58,
+        "volumeRatio": 0.4,
+        "volume": 1133,
         "score": 43,
         "setup": "Zayıf"
       },
@@ -1016,7 +1007,16 @@
         "name": "Koç Holding A.Ş.",
         "changePct": 0.84,
         "volumeRatio": 1.09,
-        "volume": 23687840,
+        "volume": 23786948,
+        "score": 43,
+        "setup": "Zayıf"
+      },
+      {
+        "symbol": "CIMSA",
+        "name": "ÇİMSA ÇİMENTO SANAYİ VE TİCARET A.Ş.",
+        "changePct": 0.59,
+        "volumeRatio": 0.94,
+        "volume": 3807552,
         "score": 43,
         "setup": "Zayıf"
       },
@@ -1034,7 +1034,7 @@
         "name": "PINAR SÜT MAMÜLLERİ SANAYİİ A.Ş.",
         "changePct": -0.12,
         "volumeRatio": 0.42,
-        "volume": 335316,
+        "volume": 335387,
         "score": 43,
         "setup": "Sıkışma"
       },
@@ -1111,15 +1111,6 @@
         "setup": "Pozitif Uyumsuzluk"
       },
       {
-        "symbol": "QNBTR",
-        "name": "QNB BANK A.Ş.",
-        "changePct": 1.77,
-        "volumeRatio": 0.82,
-        "volume": 6643,
-        "score": 41,
-        "setup": "Zayıf"
-      },
-      {
         "symbol": "YGGYO",
         "name": "YENİ GİMAT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
         "changePct": -1.6,
@@ -1183,6 +1174,15 @@
         "setup": "Zayıf"
       },
       {
+        "symbol": "QNBTR",
+        "name": "QNB BANK A.Ş.",
+        "changePct": 1.77,
+        "volumeRatio": 0.82,
+        "volume": 6643,
+        "score": 40,
+        "setup": "Zayıf"
+      },
+      {
         "symbol": "KONYA",
         "name": "KONYA ÇİMENTO SANAYİİ A.Ş.",
         "changePct": 1.71,
@@ -1196,7 +1196,7 @@
         "name": "ALARKO CARRIER SANAYİ VE TİCARET A.Ş.",
         "changePct": -0.74,
         "volumeRatio": 0.66,
-        "volume": 21969,
+        "volume": 22072,
         "score": 40,
         "setup": "Zayıf"
       },
@@ -1235,15 +1235,6 @@
         "volume": 19400,
         "score": 40,
         "setup": "Zayıf"
-      },
-      {
-        "symbol": "GSDHO",
-        "name": "GSD HOLDİNG A.Ş.",
-        "changePct": 0.27,
-        "volumeRatio": 0.35,
-        "volume": 2007591,
-        "score": 40,
-        "setup": "Sıkışma"
       },
       {
         "symbol": "GWIND",
@@ -1307,8 +1298,17 @@
         "volume": 824869,
         "score": 39,
         "setup": "Zayıf"
+      },
+      {
+        "symbol": "IZMDC",
+        "name": "İZMİR DEMİR ÇELİK SANAYİ A.Ş.",
+        "changePct": -3.65,
+        "volumeRatio": 0.77,
+        "volume": 3833379,
+        "score": 39,
+        "setup": "Zayıf"
       }
     ]
   },
-  "updatedAt": "2026-12-18 20:52:37"
+  "updatedAt": "2026-12-21 23:18:56"
 }
