@@ -1,8 +1,8 @@
 {
   "universe": "BIST Tüm",
   "requested": 627,
-  "completed": 528,
-  "failed": 99,
+  "completed": 533,
+  "failed": 94,
   "shardCount": 4,
-  "updatedAt": "2026-12-22 21:44:29"
+  "updatedAt": "2026-12-23 21:39:38"
 }
